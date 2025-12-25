@@ -1,0 +1,7 @@
+{
+  "name": "avatarApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
